@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 10vh;
+    
+}
+
+.registro {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    width: 380px;
+}
+
+.titulo {
+    text-align: center;
+    color: #1a73e8;
+    margin-bottom: 1.5rem;
+}
+
+.contenedores {
+    margin-bottom: 1.2rem;
+}
+
+.etiqueta_texto {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+}
+
+.input_formulario {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+
+.input_error {
+    border-color: #d93025 !important;
+    background-color: #fff8f7;
+}
+
+.input_valido {
+    border-color: #1e8e3e !important;
+    background-color: #f6fdf9;
+}
+
+.mensaje_ayuda_error {
+    color: #d93025;
+    font-size: 0.8rem;
+    margin-top: 5px;
+    height: 1rem;
+}
+
+.terminos {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.boton {
+    width: 100%;
+    padding: 14px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.boton:hover {
+    background-color: blue;
+}

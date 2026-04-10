@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+    <title>Validación</title>
+</head>
+<body>
+
+<div class="registro">
+    <h2 class="titulo">Nueva Validación</h2>
+    
+    <form id="registro">
+        <div class="contenedores">
+            <label for="usuario" class="etiqueta_texto">Usuario</label>
+            <input type="text" id="usuario" class="input_formulario" placeholder="Mínimo 5 caracteres">
+            <div id="error_usuario" class="mensaje_ayuda_error"></div>
+        </div>
+
+        <div class="contenedores">
+            <label for="password" class="etiqueta_texto">Contraseña</label>
+            <input type="password" id="password" class="input_formulario" placeholder="Mínimo 6 caracteres">
+            <div id="error_password" class="mensaje_ayuda_error"></div>
+        </div>
+
+        <div class="contenedores">
+            <label for="edad" class="etiqueta_texto">Edad Actual</label>
+            <input type="number" id="edad" class="input_formulario" placeholder="Ej: 19">
+            <div id="error_edad" class="mensaje_ayuda_error"></div>
+        </div>
+
+        <div class="terminos">
+            <input type="checkbox" id="condiciones">
+            <label for="condiciones" style="font-size: 0.9rem; color: #555;">Acepto los términos de uso</label>
+        </div>
+        <div id="error_check" class="mensaje_ayuda_error" style="margin-bottom: 10px;"></div>
+
+        <button type="submit" class="boton">Crear Cuenta</button>
+    </form>
+</div>
+
+</body>
+</html>
